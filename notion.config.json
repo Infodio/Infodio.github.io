@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "role": "super-admin",
+      "id": "4298a89588a1811982e5e9682b30e677",
+      "approved": true,
+      "title": "슈퍼관리자 매뉴얼",
+      "home": "/super-admin/",
+      "sidebar": "/",
+      "chapters": [
+        {
+          "heading": "1. 서비스 개요",
+          "path": "overview.md"
+        },
+        {
+          "heading": "2. CMS 시작하기",
+          "path": "getting-started.md"
+        },
+        {
+          "heading": "3. 프로젝트 설정 및 관리",
+          "path": "project-settings.md"
+        },
+        {
+          "heading": "4. 홈 화면 구성 및 관리",
+          "path": "home.md"
+        },
+        {
+          "heading": "5. 행사 콘텐츠 등록 및 관리",
+          "path": "contents.md"
+        },
+        {
+          "heading": "6. 투어맵 구성 및 관리",
+          "path": "tour-map.md"
+        },
+        {
+          "heading": "7. 스탬프 투어 운영",
+          "path": "stamp-tour.md"
+        },
+        {
+          "heading": "8. 부가 서비스 설정 및 관리",
+          "path": "services.md"
+        },
+        {
+          "heading": "9. 안내 페이지 공개 및 운영",
+          "path": "publishing.md"
+        },
+        {
+          "heading": "10. 대시보드 및 이용 통계",
+          "path": "dashboard.md"
+        },
+        {
+          "heading": "11. 자주 묻는 질문(FAQ) 및 문제 해결",
+          "path": "faq.md"
+        }
+      ],
+      "sourceTitle": "인포디오 CMS 사용자 매뉴얼 - 슈퍼 관리자"
+    },
+    {
+      "role": "project-admin",
+      "id": "4298a89588a181dba70bd10cbdc301ee",
+      "approved": true,
+      "title": "프로젝트 관리자 매뉴얼",
+      "home": "/project-admin/",
+      "sidebar": "/project-admin/",
+      "chapters": [
+        {
+          "heading": "1. 서비스 개요",
+          "path": "project-admin/chapter-1.md"
+        },
+        {
+          "heading": "2. CMS 시작하기",
+          "path": "project-admin/chapter-2.md"
+        },
+        {
+          "heading": "3. 프로젝트 설정 및 관리",
+          "path": "project-admin/chapter-3.md"
+        },
+        {
+          "heading": "4. 홈 화면 구성 및 관리",
+          "path": "project-admin/chapter-4.md"
+        },
+        {
+          "heading": "5. 행사 콘텐츠 등록 및 관리",
+          "path": "project-admin/chapter-5.md"
+        },
+        {
+          "heading": "6. 투어맵 구성 및 관리",
+          "path": "project-admin/chapter-6.md"
+        },
+        {
+          "heading": "7. 스탬프 투어 운영",
+          "path": "project-admin/chapter-7.md"
+        },
+        {
+          "heading": "8. 부가 서비스 설정 및 관리",
+          "path": "project-admin/chapter-8.md"
+        },
+        {
+          "heading": "9. 안내 페이지 공개 및 운영",
+          "path": "project-admin/chapter-9.md"
+        },
+        {
+          "heading": "10. 대시보드 및 이용 통계",
+          "path": "project-admin/chapter-10.md"
+        },
+        {
+          "heading": "11. 자주 묻는 질문(FAQ) 및 문제 해결",
+          "path": "project-admin/chapter-11.md"
+        }
+      ],
+      "sourceTitle": "인포디오 CMS 사용자 매뉴얼 - 프로젝트 관리자"
+    },
+    {
+      "role": "partner",
+      "id": "4298a89588a181ac92f2e170837f00a2",
+      "approved": true,
+      "title": "파트너 매뉴얼",
+      "home": "/partner/",
+      "sidebar": "/partner/",
+      "chapters": [
+        {
+          "heading": "1. 서비스 개요",
+          "path": "partner/chapter-1.md"
+        },
+        {
+          "heading": "2. CMS 시작하기",
+          "path": "partner/chapter-2.md"
+        },
+        {
+          "heading": "3. 공지사항 등록 및 관리",
+          "path": "partner/chapter-3.md"
+        },
+        {
+          "heading": "4. 스탬프 투어 보상 수령",
+          "path": "partner/chapter-4.md"
+        },
+        {
+          "heading": "5. 자주 묻는 질문(FAQ) 및 문제 해결",
+          "path": "partner/chapter-5.md"
+        }
+      ],
+      "sourceTitle": "인포디오 CMS 사용자 매뉴얼 - 파트너"
+    }
+  ]
+}

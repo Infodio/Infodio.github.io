@@ -1,0 +1,63 @@
+name: Notion 동기화 및 배포
+
+on:
+  workflow_dispatch:
+    inputs:
+      deploy:
+        description: GitHub Pages에 배포
+        required: true
+        default: false
+        type: boolean
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run notion:sync
+        env:
+          NOTION_API_TOKEN: ${{ secrets.NOTION_API_TOKEN }}
+      - run: npm run docs:validate
+      - run: npm run docs:build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: synced-manual-source
+          retention-days: 90
+          include-hidden-files: true
+          path: |
+            docs/**/*.md
+            docs/public/images/notion/
+            docs/.vitepress/generated-sidebars.json
+            notion.config.json
+            notion.manifest.json
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: docs/.vitepress/dist
+
+  deploy:
+    if: inputs.deploy
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

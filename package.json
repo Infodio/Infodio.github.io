@@ -1,0 +1,18 @@
+{
+  "name": "infodio-manual",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs",
+    "notion:discover": "node scripts/notion-sync.mjs --discover",
+    "notion:sync": "node scripts/notion-sync.mjs",
+    "docs:validate": "node scripts/validate-docs.mjs",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.4"
+  }
+}
